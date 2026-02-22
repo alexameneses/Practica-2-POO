@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+   <div id="titulo"> <h1>PRACTICA 2- Desarrollo de Aplicaciones con HTML y JavaScriptObjetivo</h1></div>
+    <h2>Alexa Ximena García Meneses</h2>
+    <!--INICIO DE MENU-------------------->
+    <div id="menu">
+    <button onclick="calcularTriangulo()">Area de triángulo</button> <br>
+    <button onclick="volumenEsfera()">Volumen de una esfera</button> <br>
+    <!--PARTE OCULTA PARA CUANDO SE SELECCIONE EL BOTÓN-->
+     <div id="esfera" class="oculto">
+        <p>Escribe el radio de la esfera:</p> <br>
+        <input type="number" id="Radio">
+        <button class="interior" onclick="calcularVolumen()">Calcular</button>
+        <button class="interior" onclick="borrarDatos()">Borrar</button> <br>
+        <div id="datos"></div>  <br>
+    </div>
+    <button onclick="conversionDivisas()">Conversión de divisas</button>
+    <!--PARTE OCULTA PARA CUANDO SE SELECCIONE EL BOTÓN-->
+    <div id="monedas" class="oculto">
+        Escribe la cantidad que deseas convertir <br>
+        <input type="number" id="conversion"> <br>
+        <button class="interior" onclick="convertirDaP()"> Convertir a dólares</button><br>
+        <button class="interior" onclick="convertirPaD()"> Convertir a pesos</button><br>
+        <button class="interior" onclick="borrarDatos()">Borrar</button> <br>
+        <div id="datos2"></div>
+    </div>
+     </div>
+</body>
+</html>
